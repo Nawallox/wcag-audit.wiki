@@ -20,7 +20,6 @@
 
 - Lijsten bevatten niet alleen <li>-elementen en elementen voor scriptondersteuning (<script> en <template>).
 
-
 (Dit houdt in dat er in een lijst (<ul> of <ol>) elementen staan die geen lijstitems (<li>) zijn, wat de structuur van de lijst breekt. Alleen <li>-elementen en scriptondersteuningselementen zoals <script> en <template> mogen in lijsten staan om de juiste HTML-structuur te behouden.)
 
 - Gebruikt ARIA-rollen voor incompatibele elementen.
