@@ -3,15 +3,19 @@
 <h2>Problemen:</h2>
 - 1. [user-scalable="no"] wordt gebruikt in het <meta name="viewport">-element of het [maximum-scale]-kenmerk is minder dan 5.
 (Dit betekent dat de website instelt dat gebruikers niet kunnen in- of uitzoomen op de pagina, of dat de maximale zoom is beperkt tot minder dan 5 keer vergroten. Dit kan problematisch zijn voor de toegankelijkheid, omdat sommige gebruikers het scherm mogelijk willen vergroten om de inhoud beter te kunnen zien.)
+
 - 2. De contrastverhouding van achtergrond- en voorgrondkleuren is niet voldoende.
 (Dit houdt in dat de kleuren van de tekst en de achtergrond niet genoeg van elkaar verschillen. Dit kan het moeilijk maken voor mensen, vooral met visuele beperkingen, om de tekst goed te lezen. Een goed contrast is belangrijk voor de leesbaarheid.)
 - 3. Links hebben geen herkenbare naam.
+
 (Dit betekent dat links op de pagina geen duidelijke of beschrijvende tekst hebben. Voor gebruikers van schermlezers kan het moeilijk zijn om te begrijpen waar een link naartoe leidt als deze bijvoorbeeld alleen "klik hier" of iets vaags zegt, zonder context.)
 - 4. Select-elementen hebben geen gekoppelde label-elementen.
 (Dit betekent dat dropdown-menu's (de <select>-elementen) niet duidelijk gelinkt zijn aan een beschrijving (label). Voor toegankelijkheid is het belangrijk dat elke invoeroptie een bijbehorend label heeft, zodat gebruikers, vooral degenen die schermlezers gebruiken, weten wat ze moeten selecteren.)
+
 - 5. Lijsten bevatten niet alleen <li>-elementen en elementen voor scriptondersteuning (<script> en <template>).
 (Dit houdt in dat er in een lijst (<ul> of <ol>) elementen staan die geen lijstitems (<li>) zijn, wat de structuur van de lijst breekt. Alleen <li>-elementen en scriptondersteuningselementen zoals <script> en <template> mogen in lijsten staan om de juiste HTML-structuur te behouden.)
 - 6. Gebruikt ARIA-rollen voor incompatibele elementen.
+
 (Dit betekent dat ARIA-rollen (die helpen bij de toegankelijkheid) worden toegepast op elementen die niet geschikt zijn voor die rol. ARIA-rollen worden gebruikt om schermlezers te vertellen wat de functie van een element is, maar als ze verkeerd worden gebruikt, kan dit verwarrend zijn voor de gebruiker.)
 
 <h2>Oplosssingen:</h2>
