@@ -11,6 +11,7 @@
 
 - Links hebben geen herkenbare naam.
 
+
 (Dit betekent dat links op de pagina geen duidelijke of beschrijvende tekst hebben. Voor gebruikers van schermlezers kan het moeilijk zijn om te begrijpen waar een link naartoe leidt als deze bijvoorbeeld alleen "klik hier" of iets vaags zegt, zonder context.)
 
 - Select-elementen hebben geen gekoppelde label-elementen.
@@ -18,6 +19,7 @@
 (Dit betekent dat dropdown-menu's (de <select>-elementen) niet duidelijk gelinkt zijn aan een beschrijving (label). Voor toegankelijkheid is het belangrijk dat elke invoeroptie een bijbehorend label heeft, zodat gebruikers, vooral degenen die schermlezers gebruiken, weten wat ze moeten selecteren.)
 
 - Lijsten bevatten niet alleen <li>-elementen en elementen voor scriptondersteuning (<script> en <template>).
+
 
 (Dit houdt in dat er in een lijst (<ul> of <ol>) elementen staan die geen lijstitems (<li>) zijn, wat de structuur van de lijst breekt. Alleen <li>-elementen en scriptondersteuningselementen zoals <script> en <template> mogen in lijsten staan om de juiste HTML-structuur te behouden.)
 
