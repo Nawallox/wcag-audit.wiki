@@ -2,7 +2,7 @@
 
 <h2>Problemen:</h2>
 
-- 1. [user-scalable="no"] wordt gebruikt in het <meta name="viewport">-element of het [maximum-scale]-kenmerk is minder dan 5.
+- [user-scalable="no"] wordt gebruikt in het <meta name="viewport">-element of het [maximum-scale]-kenmerk is minder dan 5.
 (Dit betekent dat de website instelt dat gebruikers niet kunnen in- of uitzoomen op de pagina, of dat de maximale zoom is beperkt tot minder dan 5 keer vergroten. Dit kan problematisch zijn voor de toegankelijkheid, omdat sommige gebruikers het scherm mogelijk willen vergroten om de inhoud beter te kunnen zien.)
 
 - 2. De contrastverhouding van achtergrond- en voorgrondkleuren is niet voldoende.
