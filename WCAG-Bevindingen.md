@@ -12,7 +12,9 @@
 - 3. Links hebben geen herkenbare naam.
 
 (Dit betekent dat links op de pagina geen duidelijke of beschrijvende tekst hebben. Voor gebruikers van schermlezers kan het moeilijk zijn om te begrijpen waar een link naartoe leidt als deze bijvoorbeeld alleen "klik hier" of iets vaags zegt, zonder context.)
+
 - 4. Select-elementen hebben geen gekoppelde label-elementen.
+
 (Dit betekent dat dropdown-menu's (de <select>-elementen) niet duidelijk gelinkt zijn aan een beschrijving (label). Voor toegankelijkheid is het belangrijk dat elke invoeroptie een bijbehorend label heeft, zodat gebruikers, vooral degenen die schermlezers gebruiken, weten wat ze moeten selecteren.)
 
 - 5. Lijsten bevatten niet alleen <li>-elementen en elementen voor scriptondersteuning (<script> en <template>).
@@ -26,17 +28,22 @@
 <h2>Oplosssingen:</h2>
 
 - 1. <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
 - 2. <p style="color: #000000; background-color: #ffffff;">Goed leesbare tekst</p>
+
 - 3. <a href="index.html">Klik hier</a>
+
 - 4. <label for="keuzes">Kies een optie:</label>
      <select id="keuzes">
      <option value="1">Optie 1</option>
      <option value="2">Optie 2</option>
      </select>
+
 - 5. <ul>
      <li>Item 1</li>
      <li>Item 2</li>
      </ul>
+
 - 6. <button>Klik hier knop</button>
 
 <h2>Goede uitkomsten:</h2> 
