@@ -26,9 +26,9 @@
 
 (Dit betekent dat ARIA-rollen (die helpen bij de toegankelijkheid) worden toegepast op elementen die niet geschikt zijn voor die rol. ARIA-rollen worden gebruikt om schermlezers te vertellen wat de functie van een element is, maar als ze verkeerd worden gebruikt, kan dit verwarrend zijn voor de gebruiker.)
 
-<h2>Oplosssingen:</h2>
+# Oplosssingen:
 
--  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+-  `<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">`
 
 -  <p style="color: #000000; background-color: #ffffff;">Goed leesbare tekst</p>
 
